@@ -1,0 +1,53 @@
+package com.example.emergencyapp;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.text.InputType;
+import android.widget.EditText;
+import android.widget.ImageView;
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+public class CreateAccountActivity extends AppCompatActivity {
+
+    private boolean isPasswordVisible = false;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_create_account);
+
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
+
+        findViewById(R.id.backBtn).setOnClickListener(v -> finish());
+
+        EditText passwordInput = findViewById(R.id.passwordInput);
+        ImageView toggle = findViewById(R.id.passwordVisibilityToggle);
+
+        toggle.setOnClickListener(v -> {
+            isPasswordVisible = !isPasswordVisible;
+            if (isPasswordVisible) {
+                passwordInput.setInputType(InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD);
+                toggle.setImageResource(android.R.drawable.ic_menu_close_clear_cancel);
+            } else {
+                passwordInput.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+                toggle.setImageResource(android.R.drawable.ic_menu_view);
+            }
+            passwordInput.setSelection(passwordInput.getText().length());
+        });
+
+        findViewById(R.id.nextBtn).setOnClickListener(v -> {
+            // Navigate back to Welcome (Login) screen after account creation
+            startActivity(new Intent(CreateAccountActivity.this, WelcomeActivity.class));
+            finish();
+        });
+    }
+}
