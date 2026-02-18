@@ -12,6 +12,7 @@
         android:layout_height="160dp"
         android:layout_marginTop="120dp"
         android:background="@drawable/logo_background"
+        android:backgroundTint="#F3E5F5"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -24,7 +25,8 @@
         app:layout_constraintBottom_toBottomOf="@+id/logoBg"
         app:layout_constraintEnd_toEndOf="@+id/logoBg"
         app:layout_constraintStart_toStartOf="@+id/logoBg"
-        app:layout_constraintTop_toTopOf="@+id/logoBg" />
+        app:layout_constraintTop_toTopOf="@+id/logoBg"
+        app:tint="#673AB7" />
 
     <TextView
         android:id="@+id/appName"
@@ -32,7 +34,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
         android:text="SafeGuard AI"
-        android:textColor="@color/white"
+        android:textColor="#1A1C3D"
         android:textSize="32sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
@@ -46,7 +48,7 @@
         android:layout_marginTop="16dp"
         android:gravity="center"
         android:text="Your Personal Emergency\nAssistant with Offline Mode"
-        android:textColor="@color/white"
+        android:textColor="#7E84A3"
         android:textSize="16sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -60,6 +62,7 @@
         android:layout_marginEnd="32dp"
         android:layout_marginBottom="64dp"
         android:background="@drawable/button_background"
+        android:backgroundTint="#673AB7"
         android:text="Get Started    →"
         android:textAllCaps="false"
         android:textColor="@color/white"

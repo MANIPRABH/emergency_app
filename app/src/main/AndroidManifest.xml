@@ -135,6 +135,36 @@
             android:name=".PermissionsActivity"
             android:exported="false" />
         <activity
+            android:name=".LanguageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HelpSupportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AboutAppActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HowOfflineModeWorksActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HowToAddContactsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PressSOSActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BecomeGuardianActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PrivacyPolicyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TermsOfServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OpenSourceLicensesActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
     </application>

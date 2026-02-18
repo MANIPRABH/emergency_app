@@ -387,9 +387,13 @@
         app:layout_constraintBottom_toBottomOf="parent">
 
         <LinearLayout
+            android:id="@+id/navMonitor"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
             android:gravity="center"
             android:orientation="vertical">
             <ImageView
@@ -406,9 +410,13 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/navUsers"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
             android:gravity="center"
             android:orientation="vertical">
             <ImageView
@@ -425,9 +433,13 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/navAlerts"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
             android:gravity="center"
             android:orientation="vertical">
             <ImageView
@@ -444,9 +456,13 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/navSettings"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
             android:gravity="center"
             android:orientation="vertical">
             <ImageView
