@@ -46,7 +46,7 @@ public class GuardianActivity extends AppCompatActivity {
         });
 
         findViewById(R.id.loginBtn).setOnClickListener(v -> {
-            startActivity(new Intent(GuardianActivity.this, MainActivity.class));
+            startActivity(new Intent(GuardianActivity.this, GuardianDashboardActivity.class));
             finishAffinity();
         });
 

@@ -1,6 +1,8 @@
 package com.example.emergencyapp;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -22,5 +24,25 @@ public class OfflineModeActivity extends AppCompatActivity {
         });
 
         findViewById(R.id.backBtn).setOnClickListener(v -> finish());
+
+        // First Aid Guide Card Navigation
+        findViewById(R.id.firstAidGuideCard).setOnClickListener(v -> {
+            startActivity(new Intent(OfflineModeActivity.this, FirstAidGuideActivity.class));
+        });
+
+        // Offline Maps Card Navigation
+        findViewById(R.id.offlineMapsCard).setOnClickListener(v -> {
+            startActivity(new Intent(OfflineModeActivity.this, OfflineMapsActivity.class));
+        });
+
+        // Document Vault Card Navigation
+        findViewById(R.id.documentVaultCard).setOnClickListener(v -> {
+            startActivity(new Intent(OfflineModeActivity.this, DocumentVaultActivity.class));
+        });
+
+        // Safety Tips Card Navigation
+        findViewById(R.id.safetyTipsCard).setOnClickListener(v -> {
+            startActivity(new Intent(OfflineModeActivity.this, SafetyTipsActivity.class));
+        });
     }
 }

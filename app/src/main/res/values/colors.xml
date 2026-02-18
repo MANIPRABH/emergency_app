@@ -21,4 +21,10 @@
 
     <color name="status_green_bg">#E8F5E9</color>
     <color name="status_green_text">#2E7D32</color>
+    <color name="status_blue_bg">#F0F4FF</color>
+    <color name="status_blue_text">#2D3142</color>
+    <color name="status_orange_bg">#FFF3E0</color>
+    <color name="status_orange_text">#E65100</color>
+
+    <color name="alert_red">#FF5252</color>
 </resources>

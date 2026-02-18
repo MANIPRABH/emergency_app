@@ -1,10 +1,10 @@
 package com.example.emergencyapp;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.os.CountDownTimer;
 import android.view.View;
 import android.widget.TextView;
-import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -61,8 +61,11 @@ public class SOSSendingActivity extends AppCompatActivity {
     }
 
     private void sendSOS() {
-        Toast.makeText(this, "Emergency SOS Sent!", Toast.LENGTH_LONG).show();
-        // Here you would typically trigger the actual SOS logic (SMS, Server call, etc.)
+        // Trigger actual SOS logic here
+        
+        // Navigate to SOS Sent screen
+        Intent intent = new Intent(this, SOSSentActivity.class);
+        startActivity(intent);
         finish();
     }
 

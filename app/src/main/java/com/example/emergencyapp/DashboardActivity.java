@@ -66,5 +66,49 @@ public class DashboardActivity extends AppCompatActivity {
                 }
             });
         }
+
+        View notificationButton = findViewById(R.id.notificationButton);
+        if (notificationButton != null) {
+            notificationButton.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    Intent intent = new Intent(DashboardActivity.this, NotificationActivity.class);
+                    startActivity(intent);
+                }
+            });
+        }
+
+        View offlineNav = findViewById(R.id.offlineNav);
+        if (offlineNav != null) {
+            offlineNav.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    Intent intent = new Intent(DashboardActivity.this, OfflineModeActivity.class);
+                    startActivity(intent);
+                }
+            });
+        }
+
+        View familyNav = findViewById(R.id.familyNav);
+        if (familyNav != null) {
+            familyNav.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    Intent intent = new Intent(DashboardActivity.this, FamilySafetyActivity.class);
+                    startActivity(intent);
+                }
+            });
+        }
+
+        View settingsNav = findViewById(R.id.settingsNav);
+        if (settingsNav != null) {
+            settingsNav.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    Intent intent = new Intent(DashboardActivity.this, SettingsActivity.class);
+                    startActivity(intent);
+                }
+            });
+        }
     }
 }

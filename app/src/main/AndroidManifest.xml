@@ -69,6 +69,72 @@
             android:name=".SelectEmergencyActivity"
             android:exported="false" />
         <activity
+            android:name=".SOSSendingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SOSSentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GuardianDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FirstAidGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CPRGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ControlBleedingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TreatingBurnsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ChokingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FracturesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HeartAttackActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OfflineMapsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DocumentVaultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SafetyTipsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FamilySafetyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddMemberActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FamilyLiveActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileSetupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmergencyContactsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MedicalInfoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PermissionsActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
     </application>

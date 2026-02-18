@@ -35,35 +35,19 @@ public class SelectEmergencyActivity extends AppCompatActivity {
             return insets;
         });
 
-        // Set up click listeners for the cards
-        findViewById(R.id.cardFire).setOnClickListener(new View.OnClickListener() {
+        // Set up click listeners for the cards to navigate to SOSSendingActivity
+        View.OnClickListener sosClickListener = new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(SelectEmergencyActivity.this, FireActivity.class));
+                startActivity(new Intent(SelectEmergencyActivity.this, SOSSendingActivity.class));
             }
-        });
+        };
 
-        findViewById(R.id.cardMedical).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                startActivity(new Intent(SelectEmergencyActivity.this, MedicalActivity.class));
-            }
-        });
-
-        findViewById(R.id.cardAccident).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                startActivity(new Intent(SelectEmergencyActivity.this, AccidentActivity.class));
-            }
-        });
-
-        findViewById(R.id.cardDisaster).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                startActivity(new Intent(SelectEmergencyActivity.this, NaturalActivity.class));
-            }
-        });
-
-        // Crime and Danger activities don't exist yet, can show a Toast or just leave for now
+        findViewById(R.id.cardFire).setOnClickListener(sosClickListener);
+        findViewById(R.id.cardMedical).setOnClickListener(sosClickListener);
+        findViewById(R.id.cardAccident).setOnClickListener(sosClickListener);
+        findViewById(R.id.cardDisaster).setOnClickListener(sosClickListener);
+        findViewById(R.id.cardCrime).setOnClickListener(sosClickListener);
+        findViewById(R.id.cardDanger).setOnClickListener(sosClickListener);
     }
 }

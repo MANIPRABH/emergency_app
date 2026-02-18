@@ -76,9 +76,12 @@
 
         <!-- First Aid Card -->
         <com.google.android.material.card.MaterialCardView
+            android:id="@+id/firstAidGuideCard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
             app:cardCornerRadius="24dp"
             app:cardElevation="2dp"
             app:strokeWidth="0dp">
@@ -140,9 +143,12 @@
 
         <!-- Offline Maps Card -->
         <com.google.android.material.card.MaterialCardView
+            android:id="@+id/offlineMapsCard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
             app:cardCornerRadius="24dp"
             app:cardElevation="2dp"
             app:strokeWidth="0dp">
@@ -204,9 +210,12 @@
 
         <!-- Document Vault Card -->
         <com.google.android.material.card.MaterialCardView
+            android:id="@+id/documentVaultCard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
             app:cardCornerRadius="24dp"
             app:cardElevation="2dp"
             app:strokeWidth="0dp">
@@ -268,9 +277,12 @@
 
         <!-- Safety Tips Card -->
         <com.google.android.material.card.MaterialCardView
+            android:id="@+id/safetyTipsCard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
             app:cardCornerRadius="24dp"
             app:cardElevation="2dp"
             app:strokeWidth="0dp">
