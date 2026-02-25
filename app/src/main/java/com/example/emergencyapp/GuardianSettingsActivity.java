@@ -30,10 +30,38 @@ public class GuardianSettingsActivity extends AppCompatActivity {
             });
         }
 
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
+        // Edit Profile Navigation
+        findViewById(R.id.btnEditProfile).setOnClickListener(v -> {
+            startActivity(new Intent(this, GuardianProfileEditActivity.class));
+        });
+
+        // Language Navigation
+        findViewById(R.id.btnLanguage).setOnClickListener(v -> {
+            startActivity(new Intent(this, LanguageActivity.class));
+        });
+
+        // Help & Support Navigation
+        findViewById(R.id.btnHelpSupport).setOnClickListener(v -> {
+            startActivity(new Intent(this, HelpSupportActivity.class));
+        });
+
+        // About App Navigation
+        findViewById(R.id.btnAboutApp).setOnClickListener(v -> {
+            startActivity(new Intent(this, AboutAppActivity.class));
+        });
+
+        // Bottom Navigation Logic
+        findViewById(R.id.navMonitor).setOnClickListener(v -> {
+            Intent intent = new Intent(this, GuardianDashboardActivity.class);
+            intent.setFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
+            startActivity(intent);
+            finish();
+        });
+
+        findViewById(R.id.navUsers).setOnClickListener(v -> {
+            Intent intent = new Intent(this, MyFamilyActivity.class);
+            startActivity(intent);
+            finish();
         });
 
         findViewById(R.id.btnLogout).setOnClickListener(new View.OnClickListener() {
@@ -45,6 +73,12 @@ public class GuardianSettingsActivity extends AppCompatActivity {
                 startActivity(intent);
                 finish();
             }
+        });
+
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
         });
     }
 }

@@ -102,6 +102,7 @@
                         android:gravity="center"
                         android:text="1"
                         android:textColor="@color/white"
+                        android:textSize="16sp"
                         android:textStyle="bold" />
 
                     <LinearLayout
@@ -114,7 +115,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Check Responsiveness"
+                            android:text="Scene Assessment"
                             android:textColor="#1A1C3D"
                             android:textSize="16sp"
                             android:textStyle="bold" />
@@ -123,7 +124,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Gently shake and shout to check if person responds"
+                            android:text="Evaluate surroundings for hazards like traffic or fire."
                             android:textColor="#7E84A3"
                             android:textSize="14sp" />
                     </LinearLayout>
@@ -155,6 +156,7 @@
                         android:gravity="center"
                         android:text="2"
                         android:textColor="@color/white"
+                        android:textSize="16sp"
                         android:textStyle="bold" />
 
                     <LinearLayout
@@ -167,7 +169,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Call Emergency Services"
+                            android:text="Check Responsiveness"
                             android:textColor="#1A1C3D"
                             android:textSize="16sp"
                             android:textStyle="bold" />
@@ -176,7 +178,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Dial 911 immediately if no response"
+                            android:text="Tap shoulders and shout to check if they respond."
                             android:textColor="#7E84A3"
                             android:textSize="14sp" />
                     </LinearLayout>
@@ -208,6 +210,7 @@
                         android:gravity="center"
                         android:text="3"
                         android:textColor="@color/white"
+                        android:textSize="16sp"
                         android:textStyle="bold" />
 
                     <LinearLayout
@@ -220,7 +223,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Check Breathing"
+                            android:text="Call 108"
                             android:textColor="#1A1C3D"
                             android:textSize="16sp"
                             android:textStyle="bold" />
@@ -229,7 +232,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Look, listen, and feel for breathing for 10 seconds"
+                            android:text="Dial emergency services and report your location."
                             android:textColor="#7E84A3"
                             android:textSize="14sp" />
                     </LinearLayout>
@@ -261,6 +264,7 @@
                         android:gravity="center"
                         android:text="4"
                         android:textColor="@color/white"
+                        android:textSize="16sp"
                         android:textStyle="bold" />
 
                     <LinearLayout
@@ -273,7 +277,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Start CPR if Needed"
+                            android:text="Check Breathing"
                             android:textColor="#1A1C3D"
                             android:textSize="16sp"
                             android:textStyle="bold" />
@@ -282,7 +286,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="30 chest compressions, 2 rescue breaths, repeat"
+                            android:text="Tilt head back and look for chest rise and fall."
                             android:textColor="#7E84A3"
                             android:textSize="14sp" />
                     </LinearLayout>

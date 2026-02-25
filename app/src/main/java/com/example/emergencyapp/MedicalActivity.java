@@ -4,7 +4,6 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
@@ -49,7 +48,8 @@ public class MedicalActivity extends AppCompatActivity {
         findViewById(R.id.btnAiVoice).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Toast.makeText(MedicalActivity.this, "AI Voice Guidance Starting...", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MedicalActivity.this, AiGuidanceActivity.class);
+                startActivity(intent);
             }
         });
     }

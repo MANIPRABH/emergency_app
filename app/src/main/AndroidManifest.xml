@@ -165,7 +165,34 @@
             android:name=".OpenSourceLicensesActivity"
             android:exported="false" />
         <activity
+            android:name=".MyFamilyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GuardianSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AlertHistoryActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GuardianProfileEditActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AiGuidanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FireAiGuidanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AccidentAiGuidanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NaturalAiGuidanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UserDetailsActivity"
             android:exported="false" />
     </application>
 

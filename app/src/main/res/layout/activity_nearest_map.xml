@@ -138,7 +138,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginStart="12dp"
                             android:layout_toEndOf="@id/iconHospital"
-                            android:text="City General Hospital"
+                            android:text="Saveetha Hospitals"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold" />
 
@@ -174,7 +174,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="2 min drive • +1 234 567 8900"
+                            android:text="2 min drive • 044 6672 6618"
                             android:textColor="@color/text_grey"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -186,6 +186,7 @@
                         android:orientation="horizontal">
 
                         <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnNavigateHospital"
                             android:layout_width="0dp"
                             android:layout_height="40dp"
                             android:layout_marginEnd="8dp"
@@ -198,6 +199,7 @@
                             android:textSize="14sp" />
 
                         <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnCallHospital"
                             android:layout_width="0dp"
                             android:layout_height="40dp"
                             android:layout_marginStart="8dp"
@@ -279,7 +281,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="3 min drive • +1 234 567 8901"
+                            android:text="3 min drive • 044 6672 6618"
                             android:textColor="@color/text_grey"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -291,6 +293,7 @@
                         android:orientation="horizontal">
 
                         <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnNavigatePolice"
                             android:layout_width="0dp"
                             android:layout_height="40dp"
                             android:layout_marginEnd="8dp"
@@ -303,6 +306,7 @@
                             android:textSize="14sp" />
 
                         <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnCallPolice"
                             android:layout_width="0dp"
                             android:layout_height="40dp"
                             android:layout_marginStart="8dp"
