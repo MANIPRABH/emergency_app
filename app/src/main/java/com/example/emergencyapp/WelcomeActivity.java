@@ -58,13 +58,31 @@ public class WelcomeActivity extends AppCompatActivity {
         }
 
         View loginBtn = findViewById(R.id.loginBtn);
+        EditText emailInput = findViewById(R.id.emailInput);
         if (loginBtn != null) {
             loginBtn.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    Intent intent = new Intent(WelcomeActivity.this, DashboardActivity.class);
-                    startActivity(intent);
-                    finishAffinity();
+                    String email = emailInput != null ? emailInput.getText().toString().trim() : "";
+                    String password = passwordInput != null ? passwordInput.getText().toString().trim() : "";
+
+                    if (email.isEmpty() || password.isEmpty())
+                        return;
+
+                    // Note: Using 'email' as username for Django if no separate field exists
+                    new UserRepository().login(email, password, new UserRepository.OnAuthListener() {
+                        @Override
+                        public void onSuccess(String message) {
+                            Intent intent = new Intent(WelcomeActivity.this, DashboardActivity.class);
+                            startActivity(intent);
+                            finishAffinity();
+                        }
+
+                        @Override
+                        public void onFailure(String error) {
+                            // Handle failure
+                        }
+                    });
                 }
             });
         }

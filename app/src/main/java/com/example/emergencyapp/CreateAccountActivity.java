@@ -45,9 +45,30 @@ public class CreateAccountActivity extends AppCompatActivity {
         });
 
         findViewById(R.id.nextBtn).setOnClickListener(v -> {
-            // Navigate back to Welcome (Login) screen after account creation
-            startActivity(new Intent(CreateAccountActivity.this, WelcomeActivity.class));
-            finish();
+            EditText emailInput = findViewById(R.id.emailInput);
+            EditText passwordInput2 = findViewById(R.id.passwordInput);
+            EditText nameInput = findViewById(R.id.nameInput);
+
+            String email = emailInput != null ? emailInput.getText().toString().trim() : "";
+            String password = passwordInput2 != null ? passwordInput2.getText().toString().trim() : "";
+            String name = nameInput != null ? nameInput.getText().toString().trim() : "";
+
+            if (email.isEmpty() || password.isEmpty())
+                return;
+
+            new UserRepository().register(email, password, email, "user", new UserRepository.OnAuthListener() {
+                @Override
+                public void onSuccess(String message) {
+                    new UserRepository().saveUserDetail("name", name);
+                    startActivity(new Intent(CreateAccountActivity.this, WelcomeActivity.class));
+                    finish();
+                }
+
+                @Override
+                public void onFailure(String error) {
+                    // Handle failure
+                }
+            });
         });
     }
 }

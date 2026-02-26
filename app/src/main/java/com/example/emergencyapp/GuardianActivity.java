@@ -46,8 +46,25 @@ public class GuardianActivity extends AppCompatActivity {
         });
 
         findViewById(R.id.loginBtn).setOnClickListener(v -> {
-            startActivity(new Intent(GuardianActivity.this, GuardianDashboardActivity.class));
-            finishAffinity();
+            EditText emailInput = findViewById(R.id.emailInput);
+            String email = emailInput != null ? emailInput.getText().toString().trim() : "";
+            String password = passwordInput != null ? passwordInput.getText().toString().trim() : "";
+
+            if (email.isEmpty() || password.isEmpty())
+                return;
+
+            new UserRepository().login(email, password, new UserRepository.OnAuthListener() {
+                @Override
+                public void onSuccess(String message) {
+                    startActivity(new Intent(GuardianActivity.this, GuardianDashboardActivity.class));
+                    finishAffinity();
+                }
+
+                @Override
+                public void onFailure(String error) {
+                    // Handle failure
+                }
+            });
         });
 
         findViewById(R.id.createAccountBtn).setOnClickListener(v -> {

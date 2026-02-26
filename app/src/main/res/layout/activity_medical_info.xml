@@ -61,6 +61,7 @@
 
                 <!-- Blood Group Buttons -->
                 <TextView
+                    android:id="@+id/bgApositive"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -71,6 +72,7 @@
                     android:textColor="#1A1C3D" />
 
                 <TextView
+                    android:id="@+id/bgAnegative"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -81,6 +83,7 @@
                     android:textColor="#1A1C3D" />
 
                 <TextView
+                    android:id="@+id/bgBpositive"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -91,6 +94,7 @@
                     android:textColor="#1A1C3D" />
 
                 <TextView
+                    android:id="@+id/bgBnegative"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -101,6 +105,7 @@
                     android:textColor="#1A1C3D" />
 
                 <TextView
+                    android:id="@+id/bgOpositive"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -111,6 +116,7 @@
                     android:textColor="#1A1C3D" />
 
                 <TextView
+                    android:id="@+id/bgOnegative"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -121,6 +127,7 @@
                     android:textColor="#1A1C3D" />
 
                 <TextView
+                    android:id="@+id/bgABpositive"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -131,6 +138,7 @@
                     android:textColor="#1A1C3D" />
 
                 <TextView
+                    android:id="@+id/bgABnegative"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_columnWeight="1"
@@ -151,6 +159,7 @@
                 android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/etAllergies"
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
                 android:layout_marginTop="8dp"
@@ -170,6 +179,7 @@
                 android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/etConditions"
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
                 android:layout_marginTop="8dp"
@@ -189,6 +199,7 @@
                 android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/etMedications"
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
                 android:layout_marginTop="8dp"

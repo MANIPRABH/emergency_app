@@ -45,9 +45,25 @@ public class GuardianRegistrationActivity extends AppCompatActivity {
         });
 
         findViewById(R.id.createAccountBtn).setOnClickListener(v -> {
-            // Navigate back to Guardian Portal (Login) after registration
-            startActivity(new Intent(GuardianRegistrationActivity.this, GuardianActivity.class));
-            finish();
+            EditText emailInput = findViewById(R.id.emailInput);
+            String email = emailInput != null ? emailInput.getText().toString().trim() : "";
+            String password = passwordInput != null ? passwordInput.getText().toString().trim() : "";
+
+            if (email.isEmpty() || password.isEmpty())
+                return;
+
+            new UserRepository().register(email, password, email, "guardian", new UserRepository.OnAuthListener() {
+                @Override
+                public void onSuccess(String message) {
+                    startActivity(new Intent(GuardianRegistrationActivity.this, GuardianActivity.class));
+                    finish();
+                }
+
+                @Override
+                public void onFailure(String error) {
+                    // Handle failure
+                }
+            });
         });
     }
 }

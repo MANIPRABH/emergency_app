@@ -19,6 +19,11 @@ public class EmergencyContactsActivity extends AppCompatActivity {
         findViewById(R.id.backBtn).setOnClickListener(v -> finish());
 
         findViewById(R.id.btnNext).setOnClickListener(v -> {
+            java.util.Map<String, Object> contacts = new java.util.HashMap<>();
+            contacts.put("contact1", "9876543210"); // This would come from UI
+            contacts.put("contact2", "0123456789");
+
+            new UserRepository().saveUserDetails(contacts);
             startActivity(new Intent(EmergencyContactsActivity.this, MedicalInfoActivity.class));
         });
 

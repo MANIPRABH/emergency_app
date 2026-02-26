@@ -34,19 +34,33 @@ public class DocumentVaultActivity extends AppCompatActivity {
                 result -> {
                     if (result.getResultCode() == RESULT_OK && result.getData() != null) {
                         Uri imageUri = result.getData().getData();
-                        Toast.makeText(this, "Document Selected Successfully", Toast.LENGTH_SHORT).show();
-                        
-                        if (lastClickedButtonId != -1) {
+                        if (imageUri != null && lastClickedButtonId != -1) {
                             TextView btn = findViewById(lastClickedButtonId);
-                            if (btn != null) {
-                                btn.setText("Uploaded");
-                                btn.setTextColor(ContextCompat.getColor(this, R.color.status_green_text));
-                                btn.setClickable(false); // Optional: disable further clicks if you want
-                            }
+                            String fileName = "doc_" + lastClickedButtonId;
+
+                            new UserRepository().uploadFile("vault", imageUri, fileName,
+                                    new UserRepository.OnUploadListener() {
+                                        @Override
+                                        public void onSuccess(String url) {
+                                            if (btn != null) {
+                                                btn.setText("Uploaded");
+                                                btn.setTextColor(ContextCompat.getColor(DocumentVaultActivity.this,
+                                                        R.color.status_green_text));
+                                                btn.setClickable(false);
+                                            }
+                                            Toast.makeText(DocumentVaultActivity.this, "File Uploaded Successfully",
+                                                    Toast.LENGTH_SHORT).show();
+                                        }
+
+                                        @Override
+                                        public void onFailure(String error) {
+                                            Toast.makeText(DocumentVaultActivity.this, "Upload Failed: " + error,
+                                                    Toast.LENGTH_SHORT).show();
+                                        }
+                                    });
                         }
                     }
-                }
-        );
+                });
 
         findViewById(R.id.backBtn).setOnClickListener(v -> onBackPressed());
 
@@ -54,17 +68,17 @@ public class DocumentVaultActivity extends AppCompatActivity {
             lastClickedButtonId = R.id.btnUploadID;
             openGallery();
         });
-        
+
         findViewById(R.id.btnUploadMedical).setOnClickListener(v -> {
             lastClickedButtonId = R.id.btnUploadMedical;
             openGallery();
         });
-        
+
         findViewById(R.id.btnUploadInsurance).setOnClickListener(v -> {
             lastClickedButtonId = R.id.btnUploadInsurance;
             openGallery();
         });
-        
+
         findViewById(R.id.btnUploadNotes).setOnClickListener(v -> {
             lastClickedButtonId = R.id.btnUploadNotes;
             openGallery();

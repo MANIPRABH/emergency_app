@@ -4,9 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.emergencyapp"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.emergencyapp"
@@ -41,4 +39,13 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
+
+    // Retrofit
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.converter.gson)
+    implementation(libs.okhttp)
+    implementation(libs.okhttp.logging)
+    implementation("com.google.android.gms:play-services-location:21.3.0")
+
+    // Firebase (To be removed after full migration) - MOVED TO REMOVAL
 }

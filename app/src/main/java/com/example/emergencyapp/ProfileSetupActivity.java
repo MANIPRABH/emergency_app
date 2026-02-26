@@ -41,20 +41,21 @@ public class ProfileSetupActivity extends AppCompatActivity {
                             profileImage.setScaleType(ImageView.ScaleType.CENTER_CROP);
                         }
                     }
-                }
-        );
+                });
 
         findViewById(R.id.backBtn).setOnClickListener(v -> finish());
 
         findViewById(R.id.btnAddPhoto).setOnClickListener(v -> openGallery());
 
         Spinner spinner = findViewById(R.id.spinnerGender);
-        String[] genders = {"Male", "Female", "Other"};
+        String[] genders = { "Male", "Female", "Other" };
         ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_spinner_item, genders);
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         spinner.setAdapter(adapter);
 
         findViewById(R.id.btnNext).setOnClickListener(v -> {
+            String gender = spinner.getSelectedItem().toString();
+            new UserRepository().saveUserDetail("gender", gender);
             startActivity(new Intent(ProfileSetupActivity.this, EmergencyContactsActivity.class));
         });
 
