@@ -31,7 +31,12 @@ public class UserRepository {
             @Override
             public void onResponse(Call<Map<String, Object>> call, Response<Map<String, Object>> response) {
                 if (response.isSuccessful() && response.body() != null) {
-                    currentUserId = ((Double) response.body().get("user_id")).intValue();
+                    Object userIdObj = response.body().get("user_id");
+                    if (userIdObj instanceof Double) {
+                        currentUserId = ((Double) userIdObj).intValue();
+                    } else if (userIdObj instanceof Integer) {
+                        currentUserId = (Integer) userIdObj;
+                    }
                     listener.onSuccess("Registration successful");
                 } else {
                     listener.onFailure("Registration failed");
@@ -62,7 +67,12 @@ public class UserRepository {
                     android.content.SharedPreferences.Editor editor = prefs.edit();
 
                     if (body.containsKey("user_id")) {
-                        currentUserId = ((Double) body.get("user_id")).intValue();
+                        Object userIdObj = body.get("user_id");
+                        if (userIdObj instanceof Double) {
+                            currentUserId = ((Double) userIdObj).intValue();
+                        } else if (userIdObj instanceof Integer) {
+                            currentUserId = (Integer) userIdObj;
+                        }
                         editor.putInt("user_id", currentUserId);
                     }
                     if (body.containsKey("access")) {
@@ -95,6 +105,7 @@ public class UserRepository {
 
             @Override
             public void onFailure(Call<Map<String, Object>> call, Throwable t) {
+                android.util.Log.e("UserRepository", "saveUserDetail failed: " + t.getMessage());
             }
         });
     }
@@ -109,6 +120,7 @@ public class UserRepository {
 
             @Override
             public void onFailure(Call<Map<String, Object>> call, Throwable t) {
+                android.util.Log.e("UserRepository", "saveUserDetails failed: " + t.getMessage());
             }
         });
     }
@@ -130,6 +142,7 @@ public class UserRepository {
 
             @Override
             public void onFailure(Call<Map<String, Object>> call, Throwable t) {
+                android.util.Log.e("UserRepository", "createAlert failed: " + t.getMessage());
             }
         });
     }
@@ -147,8 +160,8 @@ public class UserRepository {
 
             okhttp3.MultipartBody.Part body = okhttp3.MultipartBody.Part.createFormData("file", fileName, requestFile);
             okhttp3.RequestBody name = okhttp3.RequestBody.create(okhttp3.MultipartBody.FORM, fileName);
-            okhttp3.RequestBody user = okhttp3.RequestBody.create(okhttp3.MultipartBody.FORM, "1"); // Assuming user ID
-                                                                                                    // 1 for now
+            okhttp3.RequestBody user = okhttp3.RequestBody.create(okhttp3.MultipartBody.FORM,
+                    String.valueOf(currentUserId));
 
             apiService.uploadDocument(body, name, user).enqueue(new retrofit2.Callback<Void>() {
                 @Override

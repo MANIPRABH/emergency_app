@@ -80,7 +80,8 @@ public class WelcomeActivity extends AppCompatActivity {
 
                         @Override
                         public void onFailure(String error) {
-                            // Handle failure
+                            android.widget.Toast.makeText(WelcomeActivity.this, "Login Failed: " + error,
+                                    android.widget.Toast.LENGTH_SHORT).show();
                         }
                     });
                 }

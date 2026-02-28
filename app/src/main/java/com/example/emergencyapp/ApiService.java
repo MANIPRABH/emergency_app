@@ -7,6 +7,8 @@ import okhttp3.ResponseBody;
 import retrofit2.Call;
 import retrofit2.http.Body;
 import retrofit2.http.Multipart;
+import retrofit2.http.GET;
+import retrofit2.http.Multipart;
 import retrofit2.http.PATCH;
 import retrofit2.http.POST;
 import retrofit2.http.PUT;
@@ -23,14 +25,14 @@ public interface ApiService {
     @POST("api/alerts/")
     Call<Map<String, Object>> createAlert(@Body Map<String, Object> data);
 
-    @retrofit2.http.GET("api/alerts/")
+    @GET("api/alerts/")
     Call<java.util.List<Map<String, Object>>> getAlerts();
 
-    @retrofit2.http.GET("api/profiles/me/")
+    @GET("api/profiles/me/")
     Call<Map<String, Object>> getProfile();
 
     @Multipart
-    @POST("documents/")
+    @POST("api/documents/")
     Call<Void> uploadDocument(
             @Part MultipartBody.Part file,
             @Part("name") RequestBody name,
